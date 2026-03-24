@@ -1,0 +1,21 @@
+              [d07b7bfn main[bbbbbb() ->
+         [7e98edResult[bbbbbb<(),[7e98edString[bbbbbb>{ [d07b7blet
+       [62cca5g[bbbbbb:[7e98edVec[bbbbbb<[7e98edString[bbbbbb> [c072c2= [ded15dstd[bbbbbb::[ded15denv[bbbbbb::
+     [d07b7bargs[bbbbbb().[d07b7bcollect[bbbbbb();[d07b7blet [62cca5a [c072c2= [62cca5g[bbbbbb\[[c99c611[bbbbbb].
+   [d07b7bparse[bbbbbb::<[ded15du64[bbbbbb>().[d07b7bunwrap[bbbbbb();[d07b7blet mut [62cca5r[c072c2=
+  [c99c610[bbbbbb;[d07b7blet mut [62cca5c[c072c2=[c99c610[bbbbbb;        [d07b7bwhile [62cca5r[c072c2<[62cca5a[bbbbbb{[62cca5r[c072c2=[d07b7be[bbbbbb(
+ [62cca5c[bbbbbb,[62cca5c[c072c2*[c99c612[bbbbbb)[c072c2-[d07b7be[bbbbbb([62cca5c[c072c2/[c99c612              [bbbbbb,[62cca5c[bbbbbb);[62cca5c[c072c2+=[c99c612[bbbbbb;} [62cca5c
+ [c072c2-=[c99c612[bbbbbb;[896ec2print!                  [bbbbbb([8dd160"Ra.: {c}
+Cha.: {r}"                    [bbbbbb); [d07b7bOk[bbbbbb(())}
+[d07b7bfn e[bbbbbb([62cca5x[bbbbbb:[ded15du32                    [bbbbbb,[62cca5y[bbbbbb:[ded15du32[bbbbbb) ->
+[ded15du64 [bbbbbb{ ([ded15dstd                    [bbbbbb::  [ded15df64 [bbbbbb::
+[ded15dconsts[bbbbbb::[7e98edPI                    [c072c2*[62cca5x [d07b7bas [ded15df64[c072c2*
+ [62cca5y [d07b7bas f64[bbbbbb).                  [d07b7bfloor[bbbbbb() [d07b7bas
+ [ded15du64[bbbbbb} [8888aa/* This              is a  donut.
+  I'm having fun        transforming/
+   my code  into them.  It looks so
+     cool, I'll make  this one my
+       fastfetch logo.  A donut
+         is  better than  the
+             Arch logo */
+
